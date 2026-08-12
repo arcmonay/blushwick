@@ -1,6 +1,6 @@
 {
   "brand": "Blushwick",
-  "generatedAt": "2026-08-12T20:47:32.908Z",
+  "generatedAt": "2026-08-12T21:42:43.114Z",
   "collections": [
     {
       "handle": "chaises",
@@ -67,7 +67,7 @@
         "tanning-chaise",
         "petal"
       ],
-      "imageSource": "chaises-2.jpg"
+      "imageSource": "chaises-1.jpg"
     },
     {
       "id": "bw-002",
@@ -92,7 +92,7 @@
         "pool-lounger",
         "citrus"
       ],
-      "imageSource": "chaises-8.jpg"
+      "imageSource": "chaises-12.jpg"
     },
     {
       "id": "bw-003",
@@ -117,7 +117,7 @@
         "adjustable-recliner",
         "cabana"
       ],
-      "imageSource": "chaises-extra-24.jpg"
+      "imageSource": "chaises-2.jpg"
     },
     {
       "id": "bw-004",
@@ -142,7 +142,7 @@
         "double-chaise",
         "breeze"
       ],
-      "imageSource": "chaises-extra-25.jpg"
+      "imageSource": "chaises-3.jpg"
     },
     {
       "id": "bw-005",
@@ -167,7 +167,7 @@
         "tanning-chaise",
         "ros"
       ],
-      "imageSource": "chaises-extra-41.jpg"
+      "imageSource": "chaises-4.jpg"
     },
     {
       "id": "bw-006",
@@ -192,7 +192,7 @@
         "pool-lounger",
         "pergola"
       ],
-      "imageSource": "chaises-extra-42.jpg"
+      "imageSource": "chaises-5.jpg"
     },
     {
       "id": "bw-007",
@@ -217,7 +217,7 @@
         "adjustable-recliner",
         "flamingo"
       ],
-      "imageSource": "chaises-2.jpg"
+      "imageSource": "chaises-6.jpg"
     },
     {
       "id": "bw-008",
@@ -242,7 +242,7 @@
         "double-chaise",
         "linen"
       ],
-      "imageSource": "chaises-8.jpg"
+      "imageSource": "chaises-7.jpg"
     },
     {
       "id": "bw-009",
@@ -267,7 +267,7 @@
         "tanning-chaise",
         "coral"
       ],
-      "imageSource": "chaises-extra-24.jpg"
+      "imageSource": "chaises-8.jpg"
     },
     {
       "id": "bw-010",
@@ -292,7 +292,7 @@
         "pool-lounger",
         "dune"
       ],
-      "imageSource": "chaises-extra-25.jpg"
+      "imageSource": "chaises-9.jpg"
     },
     {
       "id": "bw-011",
@@ -317,7 +317,7 @@
         "adjustable-recliner",
         "spritz"
       ],
-      "imageSource": "chaises-extra-41.jpg"
+      "imageSource": "chaises-pexels-1.jpg"
     },
     {
       "id": "bw-012",
@@ -342,7 +342,7 @@
         "double-chaise",
         "marisol"
       ],
-      "imageSource": "chaises-extra-42.jpg"
+      "imageSource": "chaises-pexels-2.jpg"
     },
     {
       "id": "bw-013",
@@ -367,7 +367,7 @@
         "tanning-chaise",
         "aperol"
       ],
-      "imageSource": "chaises-2.jpg"
+      "imageSource": "chaises-pexels-3.jpg"
     },
     {
       "id": "bw-014",
@@ -392,7 +392,7 @@
         "pool-lounger",
         "paloma"
       ],
-      "imageSource": "chaises-8.jpg"
+      "imageSource": "chaises-pexels-4.jpg"
     },
     {
       "id": "bw-015",
@@ -417,7 +417,7 @@
         "adjustable-recliner",
         "hibiscus"
       ],
-      "imageSource": "chaises-extra-24.jpg"
+      "imageSource": "chaises-pexels-5.jpg"
     },
     {
       "id": "bw-016",
@@ -442,7 +442,7 @@
         "double-chaise",
         "solara"
       ],
-      "imageSource": "chaises-extra-25.jpg"
+      "imageSource": "chaises-1.jpg"
     },
     {
       "id": "bw-017",
@@ -467,7 +467,7 @@
         "sectional",
         "cabana"
       ],
-      "imageSource": "sofas-3.jpg"
+      "imageSource": "sofas-1.jpg"
     },
     {
       "id": "bw-018",
@@ -492,7 +492,7 @@
         "loveseat",
         "breeze"
       ],
-      "imageSource": "sofas-4.jpg"
+      "imageSource": "sofas-2.jpg"
     },
     {
       "id": "bw-019",
@@ -517,7 +517,7 @@
         "conversation-set",
         "ros"
       ],
-      "imageSource": "sofas-6.jpg"
+      "imageSource": "sofas-3.jpg"
     },
     {
       "id": "bw-020",
@@ -542,7 +542,7 @@
         "daybed-sofa",
         "pergola"
       ],
-      "imageSource": "sofas-extra-26.jpg"
+      "imageSource": "sofas-4.jpg"
     },
     {
       "id": "bw-021",
@@ -567,7 +567,7 @@
         "sectional",
         "flamingo"
       ],
-      "imageSource": "sofas-extra-27.jpg"
+      "imageSource": "sofas-5.jpg"
     },
     {
       "id": "bw-022",
@@ -592,7 +592,7 @@
         "loveseat",
         "linen"
       ],
-      "imageSource": "sofas-extra-43.jpg"
+      "imageSource": "sofas-6.jpg"
     },
     {
       "id": "bw-023",
@@ -617,7 +617,7 @@
         "conversation-set",
         "coral"
       ],
-      "imageSource": "sofas-extra-44.jpg"
+      "imageSource": "sofas-7.jpg"
     },
     {
       "id": "bw-024",
@@ -642,7 +642,7 @@
         "daybed-sofa",
         "dune"
       ],
-      "imageSource": "sofas-3.jpg"
+      "imageSource": "sofas-8.jpg"
     },
     {
       "id": "bw-025",
@@ -667,7 +667,7 @@
         "sectional",
         "spritz"
       ],
-      "imageSource": "sofas-4.jpg"
+      "imageSource": "sofas-9.jpg"
     },
     {
       "id": "bw-026",
@@ -692,7 +692,7 @@
         "loveseat",
         "marisol"
       ],
-      "imageSource": "sofas-6.jpg"
+      "imageSource": "sofas-pexels-1.jpg"
     },
     {
       "id": "bw-027",
@@ -717,7 +717,7 @@
         "conversation-set",
         "aperol"
       ],
-      "imageSource": "sofas-extra-26.jpg"
+      "imageSource": "sofas-pexels-2.jpg"
     },
     {
       "id": "bw-028",
@@ -742,7 +742,7 @@
         "daybed-sofa",
         "paloma"
       ],
-      "imageSource": "sofas-extra-27.jpg"
+      "imageSource": "sofas-pexels-3.jpg"
     },
     {
       "id": "bw-029",
@@ -767,7 +767,7 @@
         "sectional",
         "hibiscus"
       ],
-      "imageSource": "sofas-extra-43.jpg"
+      "imageSource": "sofas-pexels-4.jpg"
     },
     {
       "id": "bw-030",
@@ -792,7 +792,7 @@
         "loveseat",
         "solara"
       ],
-      "imageSource": "sofas-extra-44.jpg"
+      "imageSource": "sofas-pexels-5.jpg"
     },
     {
       "id": "bw-031",
@@ -817,7 +817,7 @@
         "conversation-set",
         "petal"
       ],
-      "imageSource": "sofas-3.jpg"
+      "imageSource": "sofas-1.jpg"
     },
     {
       "id": "bw-032",
@@ -842,7 +842,7 @@
         "daybed-sofa",
         "citrus"
       ],
-      "imageSource": "sofas-4.jpg"
+      "imageSource": "sofas-2.jpg"
     },
     {
       "id": "bw-033",
@@ -892,7 +892,7 @@
         "dining-chair-pair",
         "pergola"
       ],
-      "imageSource": "dining-2.jpg"
+      "imageSource": "dining-10.jpg"
     },
     {
       "id": "bw-035",
@@ -917,7 +917,7 @@
         "bistro-set",
         "flamingo"
       ],
-      "imageSource": "dining-extra-28.jpg"
+      "imageSource": "dining-11.jpg"
     },
     {
       "id": "bw-036",
@@ -942,7 +942,7 @@
         "bar-cart-table",
         "linen"
       ],
-      "imageSource": "dining-extra-45.jpg"
+      "imageSource": "dining-12.jpg"
     },
     {
       "id": "bw-037",
@@ -967,7 +967,7 @@
         "dining-table",
         "coral"
       ],
-      "imageSource": "dining-1.jpg"
+      "imageSource": "dining-13.jpg"
     },
     {
       "id": "bw-038",
@@ -1017,7 +1017,7 @@
         "bistro-set",
         "spritz"
       ],
-      "imageSource": "dining-extra-28.jpg"
+      "imageSource": "dining-3.jpg"
     },
     {
       "id": "bw-040",
@@ -1042,7 +1042,7 @@
         "bar-cart-table",
         "marisol"
       ],
-      "imageSource": "dining-extra-45.jpg"
+      "imageSource": "dining-4.jpg"
     },
     {
       "id": "bw-041",
@@ -1067,7 +1067,7 @@
         "dining-table",
         "aperol"
       ],
-      "imageSource": "dining-1.jpg"
+      "imageSource": "dining-5.jpg"
     },
     {
       "id": "bw-042",
@@ -1092,7 +1092,7 @@
         "dining-chair-pair",
         "paloma"
       ],
-      "imageSource": "dining-2.jpg"
+      "imageSource": "dining-6.jpg"
     },
     {
       "id": "bw-043",
@@ -1117,7 +1117,7 @@
         "bistro-set",
         "hibiscus"
       ],
-      "imageSource": "dining-extra-28.jpg"
+      "imageSource": "dining-7.jpg"
     },
     {
       "id": "bw-044",
@@ -1142,7 +1142,7 @@
         "bar-cart-table",
         "solara"
       ],
-      "imageSource": "dining-extra-45.jpg"
+      "imageSource": "dining-8.jpg"
     },
     {
       "id": "bw-045",
@@ -1167,7 +1167,7 @@
         "dining-table",
         "petal"
       ],
-      "imageSource": "dining-1.jpg"
+      "imageSource": "dining-9.jpg"
     },
     {
       "id": "bw-046",
@@ -1192,7 +1192,7 @@
         "dining-chair-pair",
         "citrus"
       ],
-      "imageSource": "dining-2.jpg"
+      "imageSource": "dining-pexels-1.jpg"
     },
     {
       "id": "bw-047",
@@ -1242,7 +1242,7 @@
         "cantilever-umbrella",
         "cabana"
       ],
-      "imageSource": "umbrellas-6.jpg"
+      "imageSource": "umbrellas-2.jpg"
     },
     {
       "id": "bw-049",
@@ -1267,7 +1267,7 @@
         "shade-sail",
         "breeze"
       ],
-      "imageSource": "umbrellas-extra-29.jpg"
+      "imageSource": "umbrellas-3.jpg"
     },
     {
       "id": "bw-050",
@@ -1292,7 +1292,7 @@
         "cabana-canopy",
         "ros"
       ],
-      "imageSource": "umbrellas-extra-46.jpg"
+      "imageSource": "umbrellas-4.jpg"
     },
     {
       "id": "bw-051",
@@ -1317,7 +1317,7 @@
         "market-umbrella",
         "pergola"
       ],
-      "imageSource": "umbrellas-extra-47.jpg"
+      "imageSource": "umbrellas-5.jpg"
     },
     {
       "id": "bw-052",
@@ -1342,7 +1342,7 @@
         "cantilever-umbrella",
         "flamingo"
       ],
-      "imageSource": "umbrellas-1.jpg"
+      "imageSource": "umbrellas-6.jpg"
     },
     {
       "id": "bw-053",
@@ -1367,7 +1367,7 @@
         "shade-sail",
         "linen"
       ],
-      "imageSource": "umbrellas-6.jpg"
+      "imageSource": "umbrellas-7.jpg"
     },
     {
       "id": "bw-054",
@@ -1392,7 +1392,7 @@
         "cabana-canopy",
         "coral"
       ],
-      "imageSource": "umbrellas-extra-29.jpg"
+      "imageSource": "umbrellas-pexels-1.jpg"
     },
     {
       "id": "bw-055",
@@ -1417,7 +1417,7 @@
         "market-umbrella",
         "dune"
       ],
-      "imageSource": "umbrellas-extra-46.jpg"
+      "imageSource": "umbrellas-pexels-2.jpg"
     },
     {
       "id": "bw-056",
@@ -1442,7 +1442,7 @@
         "cantilever-umbrella",
         "spritz"
       ],
-      "imageSource": "umbrellas-extra-47.jpg"
+      "imageSource": "umbrellas-pexels-3.jpg"
     },
     {
       "id": "bw-057",
@@ -1467,7 +1467,7 @@
         "shade-sail",
         "marisol"
       ],
-      "imageSource": "umbrellas-1.jpg"
+      "imageSource": "umbrellas-pexels-4.jpg"
     },
     {
       "id": "bw-058",
@@ -1492,7 +1492,7 @@
         "cabana-canopy",
         "aperol"
       ],
-      "imageSource": "umbrellas-6.jpg"
+      "imageSource": "umbrellas-1.jpg"
     },
     {
       "id": "bw-059",
@@ -1517,7 +1517,7 @@
         "drink-table",
         "pergola"
       ],
-      "imageSource": "tables-2.jpg"
+      "imageSource": "tables-1.jpg"
     },
     {
       "id": "bw-060",
@@ -1542,7 +1542,7 @@
         "nesting-tables",
         "flamingo"
       ],
-      "imageSource": "tables-3.jpg"
+      "imageSource": "tables-2.jpg"
     },
     {
       "id": "bw-061",
@@ -1567,7 +1567,7 @@
         "ottoman-table",
         "linen"
       ],
-      "imageSource": "tables-6.jpg"
+      "imageSource": "tables-3.jpg"
     },
     {
       "id": "bw-062",
@@ -1592,7 +1592,7 @@
         "planter-stand",
         "coral"
       ],
-      "imageSource": "tables-extra-30.jpg"
+      "imageSource": "tables-4.jpg"
     },
     {
       "id": "bw-063",
@@ -1617,7 +1617,7 @@
         "drink-table",
         "dune"
       ],
-      "imageSource": "tables-extra-48.jpg"
+      "imageSource": "tables-5.jpg"
     },
     {
       "id": "bw-064",
@@ -1642,7 +1642,7 @@
         "nesting-tables",
         "spritz"
       ],
-      "imageSource": "tables-2.jpg"
+      "imageSource": "tables-6.jpg"
     },
     {
       "id": "bw-065",
@@ -1667,7 +1667,7 @@
         "ottoman-table",
         "marisol"
       ],
-      "imageSource": "tables-3.jpg"
+      "imageSource": "tables-7.jpg"
     },
     {
       "id": "bw-066",
@@ -1692,7 +1692,7 @@
         "planter-stand",
         "aperol"
       ],
-      "imageSource": "tables-6.jpg"
+      "imageSource": "tables-8.jpg"
     },
     {
       "id": "bw-067",
@@ -1717,7 +1717,7 @@
         "drink-table",
         "paloma"
       ],
-      "imageSource": "tables-extra-30.jpg"
+      "imageSource": "tables-9.jpg"
     },
     {
       "id": "bw-068",
@@ -1742,7 +1742,7 @@
         "nesting-tables",
         "hibiscus"
       ],
-      "imageSource": "tables-extra-48.jpg"
+      "imageSource": "tables-pexels-1.jpg"
     },
     {
       "id": "bw-069",
@@ -1767,7 +1767,7 @@
         "ottoman-table",
         "solara"
       ],
-      "imageSource": "tables-2.jpg"
+      "imageSource": "tables-pexels-2.jpg"
     },
     {
       "id": "bw-070",
@@ -1792,7 +1792,7 @@
         "planter-stand",
         "petal"
       ],
-      "imageSource": "tables-3.jpg"
+      "imageSource": "tables-pexels-3.jpg"
     },
     {
       "id": "bw-071",
@@ -1842,7 +1842,7 @@
         "hanging-chair",
         "ros"
       ],
-      "imageSource": "hammocks-3.jpg"
+      "imageSource": "hammocks-2.jpg"
     },
     {
       "id": "bw-073",
@@ -1867,7 +1867,7 @@
         "porch-swing",
         "pergola"
       ],
-      "imageSource": "hammocks-5.jpg"
+      "imageSource": "hammocks-3.jpg"
     },
     {
       "id": "bw-074",
@@ -1892,7 +1892,7 @@
         "stand-hammock",
         "flamingo"
       ],
-      "imageSource": "hammocks-6.jpg"
+      "imageSource": "hammocks-4.jpg"
     },
     {
       "id": "bw-075",
@@ -1917,7 +1917,7 @@
         "rope-hammock",
         "linen"
       ],
-      "imageSource": "hammocks-extra-49.jpg"
+      "imageSource": "hammocks-5.jpg"
     },
     {
       "id": "bw-076",
@@ -1942,7 +1942,7 @@
         "hanging-chair",
         "coral"
       ],
-      "imageSource": "hammocks-1.jpg"
+      "imageSource": "hammocks-pexels-1.jpg"
     },
     {
       "id": "bw-077",
@@ -1967,7 +1967,7 @@
         "porch-swing",
         "dune"
       ],
-      "imageSource": "hammocks-3.jpg"
+      "imageSource": "hammocks-pexels-2.jpg"
     },
     {
       "id": "bw-078",
@@ -1992,7 +1992,7 @@
         "stand-hammock",
         "spritz"
       ],
-      "imageSource": "hammocks-5.jpg"
+      "imageSource": "hammocks-pexels-3.jpg"
     },
     {
       "id": "bw-079",
@@ -2017,7 +2017,7 @@
         "rope-hammock",
         "marisol"
       ],
-      "imageSource": "hammocks-6.jpg"
+      "imageSource": "hammocks-1.jpg"
     },
     {
       "id": "bw-080",
@@ -2042,7 +2042,7 @@
         "hanging-chair",
         "aperol"
       ],
-      "imageSource": "hammocks-extra-49.jpg"
+      "imageSource": "hammocks-2.jpg"
     },
     {
       "id": "bw-081",
@@ -2067,7 +2067,7 @@
         "porch-swing",
         "paloma"
       ],
-      "imageSource": "hammocks-1.jpg"
+      "imageSource": "hammocks-3.jpg"
     },
     {
       "id": "bw-082",
@@ -2092,7 +2092,7 @@
         "stand-hammock",
         "hibiscus"
       ],
-      "imageSource": "hammocks-3.jpg"
+      "imageSource": "hammocks-4.jpg"
     },
     {
       "id": "bw-083",
@@ -2117,7 +2117,7 @@
         "lumbar-pillow",
         "flamingo"
       ],
-      "imageSource": "cushions-4.jpg"
+      "imageSource": "cushions-1.jpg"
     },
     {
       "id": "bw-084",
@@ -2142,7 +2142,7 @@
         "floor-cushion",
         "linen"
       ],
-      "imageSource": "cushions-5.jpg"
+      "imageSource": "cushions-2.jpg"
     },
     {
       "id": "bw-085",
@@ -2167,7 +2167,7 @@
         "chaise-pad",
         "coral"
       ],
-      "imageSource": "cushions-extra-50.jpg"
+      "imageSource": "cushions-3.jpg"
     },
     {
       "id": "bw-086",
@@ -2192,7 +2192,7 @@
         "throw-blanket",
         "dune"
       ],
-      "imageSource": "cushions-extra-51.jpg"
+      "imageSource": "cushions-4.jpg"
     },
     {
       "id": "bw-087",
@@ -2217,7 +2217,7 @@
         "lumbar-pillow",
         "spritz"
       ],
-      "imageSource": "cushions-4.jpg"
+      "imageSource": "cushions-5.jpg"
     },
     {
       "id": "bw-088",
@@ -2242,7 +2242,7 @@
         "floor-cushion",
         "marisol"
       ],
-      "imageSource": "cushions-5.jpg"
+      "imageSource": "cushions-6.jpg"
     },
     {
       "id": "bw-089",
@@ -2267,7 +2267,7 @@
         "chaise-pad",
         "aperol"
       ],
-      "imageSource": "cushions-extra-50.jpg"
+      "imageSource": "cushions-7.jpg"
     },
     {
       "id": "bw-090",
@@ -2292,7 +2292,7 @@
         "throw-blanket",
         "paloma"
       ],
-      "imageSource": "cushions-extra-51.jpg"
+      "imageSource": "cushions-pexels-1.jpg"
     },
     {
       "id": "bw-091",
@@ -2317,7 +2317,7 @@
         "lumbar-pillow",
         "hibiscus"
       ],
-      "imageSource": "cushions-4.jpg"
+      "imageSource": "cushions-pexels-2.jpg"
     },
     {
       "id": "bw-092",
@@ -2342,7 +2342,7 @@
         "floor-cushion",
         "solara"
       ],
-      "imageSource": "cushions-5.jpg"
+      "imageSource": "cushions-pexels-3.jpg"
     },
     {
       "id": "bw-093",
@@ -2367,7 +2367,7 @@
         "chaise-pad",
         "petal"
       ],
-      "imageSource": "cushions-extra-50.jpg"
+      "imageSource": "cushions-pexels-4.jpg"
     },
     {
       "id": "bw-094",
@@ -2392,7 +2392,7 @@
         "throw-blanket",
         "citrus"
       ],
-      "imageSource": "cushions-extra-51.jpg"
+      "imageSource": "cushions-1.jpg"
     },
     {
       "id": "bw-095",
@@ -2417,7 +2417,7 @@
         "lumbar-pillow",
         "cabana"
       ],
-      "imageSource": "cushions-4.jpg"
+      "imageSource": "cushions-2.jpg"
     },
     {
       "id": "bw-096",
@@ -2442,7 +2442,7 @@
         "floor-cushion",
         "breeze"
       ],
-      "imageSource": "cushions-5.jpg"
+      "imageSource": "cushions-3.jpg"
     },
     {
       "id": "bw-097",
@@ -2467,7 +2467,7 @@
         "linen",
         "kit"
       ],
-      "imageSource": "bundles-3.jpg"
+      "imageSource": "bundles-1.jpg"
     },
     {
       "id": "bw-098",
@@ -2492,7 +2492,7 @@
         "coral",
         "kit"
       ],
-      "imageSource": "bundles-5.jpg"
+      "imageSource": "bundles-2.jpg"
     },
     {
       "id": "bw-099",
@@ -2517,7 +2517,7 @@
         "dune",
         "kit"
       ],
-      "imageSource": "bundles-8.jpg"
+      "imageSource": "bundles-3.jpg"
     },
     {
       "id": "bw-100",
@@ -2542,7 +2542,7 @@
         "spritz",
         "kit"
       ],
-      "imageSource": "bundles-extra-52.jpg"
+      "imageSource": "bundles-4.jpg"
     },
     {
       "id": "bw-101",
@@ -2567,7 +2567,7 @@
         "marisol",
         "kit"
       ],
-      "imageSource": "bundles-3.jpg"
+      "imageSource": "bundles-5.jpg"
     },
     {
       "id": "bw-102",
@@ -2592,7 +2592,7 @@
         "aperol",
         "kit"
       ],
-      "imageSource": "bundles-5.jpg"
+      "imageSource": "bundles-6.jpg"
     },
     {
       "id": "bw-103",
@@ -2617,7 +2617,7 @@
         "paloma",
         "kit"
       ],
-      "imageSource": "bundles-8.jpg"
+      "imageSource": "bundles-7.jpg"
     },
     {
       "id": "bw-104",
@@ -2642,7 +2642,7 @@
         "hibiscus",
         "kit"
       ],
-      "imageSource": "bundles-extra-52.jpg"
+      "imageSource": "bundles-8.jpg"
     },
     {
       "id": "bw-105",
@@ -2667,7 +2667,7 @@
         "solara",
         "kit"
       ],
-      "imageSource": "bundles-3.jpg"
+      "imageSource": "bundles-9.jpg"
     },
     {
       "id": "bw-106",
@@ -2692,7 +2692,7 @@
         "petal",
         "kit"
       ],
-      "imageSource": "bundles-5.jpg"
+      "imageSource": "bundles-pexels-1.jpg"
     },
     {
       "id": "bw-107",
@@ -2717,7 +2717,7 @@
         "citrus",
         "kit"
       ],
-      "imageSource": "bundles-8.jpg"
+      "imageSource": "bundles-pexels-2.jpg"
     },
     {
       "id": "bw-108",
@@ -2742,7 +2742,7 @@
         "cabana",
         "kit"
       ],
-      "imageSource": "bundles-extra-52.jpg"
+      "imageSource": "bundles-pexels-3.jpg"
     }
   ]
 }

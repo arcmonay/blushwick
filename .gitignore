@@ -41,3 +41,8 @@ yarn-error.log*
 next-env.d.ts
 
 .vercel
+
+# source photo library (regenerate with npm run photos)
+assets/photo-library/*.jpg
+assets/photo-library/*.png
+assets/photo-library/*.webp
