@@ -33,37 +33,33 @@ export default async function ProductPage({ params }: { params: Params }) {
   const related = getProductsByCollection(product.collection)
     .filter((p) => p.id !== product.id)
     .slice(0, 4);
+  const shortTitle = product.title.replace("Blushwick ", "");
 
   return (
     <>
-      <article className="container grid gap-10 py-10 md:grid-cols-2 md:py-16">
-        <ProductVisual product={product} priority className="!aspect-square" />
-        <div>
+      <article className="poster" style={{ minHeight: "auto", paddingBottom: "3rem" }}>
+        <div className="polaroid polaroid--hero" style={{ maxWidth: "28rem" }}>
+          <ProductVisual product={product} priority className="!aspect-[4/5] !border-0" />
+        </div>
+        <div className="poster__copy" style={{ paddingTop: 0 }}>
           {collection ? (
-            <p className="text-sm text-[var(--ink-faint)]">
-              <Link
-                href={`/collections/${collection.handle}`}
-                className="hover:text-[var(--ink)]"
-              >
-                {collection.title}
-              </Link>
+            <p className="eyebrow">
+              <Link href={`/collections/${collection.handle}`}>{collection.title}</Link>
             </p>
           ) : null}
-          <h1 className="font-display mt-2 text-4xl tracking-tight md:text-5xl">
-            {product.title}
+          <h1 className="font-display poster__title" style={{ fontSize: "clamp(2.4rem, 6vw, 4.2rem)" }}>
+            {shortTitle}
           </h1>
-          <p className="mt-4 text-2xl font-semibold">
+          <p className="mt-4 text-xl">
             {formatMoney(product.price)}
             {product.compareAtPrice ? (
-              <span className="ml-3 text-base font-normal text-[var(--ink-faint)] line-through">
+              <span className="ml-3 text-base text-[var(--ink-faint)] line-through">
                 {formatMoney(product.compareAtPrice)}
               </span>
             ) : null}
           </p>
-          <p className="mt-5 max-w-xl text-[var(--ink-muted)] leading-relaxed">
-            {product.description}
-          </p>
-          <ul className="mt-8 space-y-3 border-t border-[var(--line)] pt-6 text-sm">
+          <p className="poster__lede">{product.description}</p>
+          <ul className="mt-8 space-y-2 text-sm">
             {[
               ["Material", product.material],
               ["Size", product.size],
@@ -72,22 +68,20 @@ export default async function ProductPage({ params }: { params: Params }) {
               ["Weight", `${product.weightLbs} lb`],
               ["SKU", product.sku],
             ].map(([label, value]) => (
-              <li key={label} className="flex justify-between gap-4">
-                <span className="text-[var(--ink-faint)]">{label}</span>
+              <li key={label} className="flex justify-between gap-4 border-b border-dashed border-[var(--line)] py-2">
+                <span className="italic text-[var(--ink-faint)]">{label}</span>
                 <strong>{value}</strong>
               </li>
             ))}
           </ul>
-          <div className="mt-8">
+          <div className="mt-2">
             <AddToCartButton handle={product.handle} />
           </div>
         </div>
       </article>
       {related.length ? (
-        <section className="container pb-16">
-          <h2 className="font-display mb-8 text-3xl tracking-tight">
-            Related in {collection?.title ?? "this collection"}
-          </h2>
+        <section className="deck">
+          <h2 className="font-display deck__title">Also on this deck</h2>
           <ProductGrid products={related} />
         </section>
       ) : null}

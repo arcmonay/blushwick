@@ -1,28 +1,35 @@
 export const metadata = {
-  title: "About",
+  title: "Who",
   description: "About Blushwick patio furniture.",
 };
 
 export default function AboutPage() {
   return (
-    <div className="container max-w-3xl py-12 md:py-16">
-      <p className="eyebrow">About</p>
-      <h1 className="font-display mt-3 text-4xl tracking-tight md:text-5xl">
-        Outdoor furniture with a sense of humor
-      </h1>
-      <div className="mt-8 space-y-5 text-lg leading-relaxed text-[var(--ink-muted)]">
-        <p>
-          Blushwick is a patio line for people who take the furniture seriously
-          and the afternoon less so. Chaises, sofas, umbrellas, hammocks, and
-          the little tables that hold the glass.
-        </p>
-        <p>
-          Import{" "}
-          <code className="text-[var(--copper)]">data/shopify-products.csv</code>{" "}
-          when you are ready to sell. Until then, the shop and cart run on the
-          local catalog.
-        </p>
+    <article className="poster" style={{ minHeight: "auto" }}>
+      <p className="poster__ghost" aria-hidden>
+        WHO
+      </p>
+      <div className="poster__copy" style={{ maxWidth: "36rem" }}>
+        <p className="eyebrow">Who</p>
+        <h1 className="font-display poster__title">
+          Furniture with
+          <br />
+          a sense of humor.
+        </h1>
+        <div className="poster__lede space-y-5" style={{ maxWidth: "32rem" }}>
+          <p>
+            Blushwick is a patio line for people who take the furniture
+            seriously and the afternoon less so. Chaises, sofas, umbrellas,
+            hammocks, and the little tables that hold the glass.
+          </p>
+          <p>
+            Import{" "}
+            <code className="text-[var(--copper)]">data/shopify-products.csv</code>{" "}
+            when you are ready to sell. Until then, the shop and bag run on the
+            local catalog.
+          </p>
+        </div>
       </div>
-    </div>
+    </article>
   );
 }

@@ -4,16 +4,18 @@ import { ProductCard } from "@/components/ProductCard";
 export function ProductGrid({ products }: { products: Product[] }) {
   if (!products.length) {
     return (
-      <p className="rounded-2xl border border-[var(--line)] bg-white p-10 text-center text-[var(--ink-muted)]">
-        No products match this filter.
+      <p className="max-w-md text-[var(--ink-muted)]">
+        Nothing on this part of the floor. Try another collection.
       </p>
     );
   }
 
   return (
-    <div className="grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      {products.map((product) => (
-        <ProductCard key={product.id} product={product} />
+    <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2">
+      {products.map((product, i) => (
+        <div key={product.id} className={i % 2 ? "sm:mt-16" : ""}>
+          <ProductCard product={product} />
+        </div>
       ))}
     </div>
   );

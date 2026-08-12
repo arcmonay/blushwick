@@ -21,42 +21,34 @@ export function ShopFilters({ collections }: { collections: Collection[] }) {
   }
 
   return (
-    <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
-      <div className="flex flex-wrap gap-2">
+    <div className="flex flex-col gap-5">
+      <div className="flex flex-wrap gap-x-4 gap-y-2">
         <button
           type="button"
           onClick={() => update({ collection: "all" })}
-          className={`rounded-full border px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] transition-colors ${
-            active === "all"
-              ? "border-[var(--ember)] bg-[rgba(232,164,179,0.25)] text-[var(--ink)]"
-              : "border-[var(--line)] text-[var(--ink-muted)] hover:border-[rgba(232,164,179,0.6)]"
-          }`}
+          className={`rail-link ${active === "all" ? "is-active" : ""}`}
         >
-          All
+          Everything
         </button>
         {collections.map((c) => (
           <button
             key={c.handle}
             type="button"
             onClick={() => update({ collection: c.handle })}
-            className={`rounded-full border px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] transition-colors ${
-              active === c.handle
-                ? "border-[var(--ember)] bg-[rgba(232,164,179,0.25)] text-[var(--ink)]"
-                : "border-[var(--line)] text-[var(--ink-muted)] hover:border-[rgba(232,164,179,0.6)]"
-            }`}
+            className={`rail-link ${active === c.handle ? "is-active" : ""}`}
           >
             {c.title}
           </button>
         ))}
       </div>
-      <label className="block w-full max-w-xs">
+      <label className="block w-full max-w-sm">
         <span className="sr-only">Search products</span>
         <input
           type="search"
           defaultValue={q}
-          placeholder="Search chaises, umbrellas…"
+          placeholder="Look for a chaise…"
           onChange={(e) => update({ q: e.target.value })}
-          className="w-full rounded-full border border-[var(--line)] bg-white px-4 py-2.5 text-sm text-[var(--ink)] outline-none placeholder:text-[var(--ink-faint)] focus:border-[rgba(232,164,179,0.7)]"
+          className="w-full border-0 border-b border-[var(--line)] bg-transparent px-0 py-2 text-sm outline-none placeholder:text-[var(--ink-faint)] focus:border-[var(--copper)]"
         />
       </label>
     </div>

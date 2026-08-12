@@ -32,8 +32,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CartProvider>
           <div className="site-shell">
             <Header />
-            <main className="flex-1">{children}</main>
-            <Footer />
+            <div className="site-main">
+              <main className="flex-1">{children}</main>
+              <Footer />
+            </div>
           </div>
         </CartProvider>
       </body>
