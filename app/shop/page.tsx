@@ -9,7 +9,7 @@ import {
 } from "@/lib/products";
 
 export const metadata = {
-  title: "The floor",
+  title: "Shop",
   description: "Browse 100+ Blushwick patio chaises, sofas, umbrellas, and bundles.",
 };
 
@@ -30,21 +30,22 @@ export default async function ShopPage({ searchParams }: Props) {
   }
 
   return (
-    <div className="deck" style={{ paddingTop: "2.5rem" }}>
-      <h1 className="font-display deck__title">The floor</h1>
-      <p className="mb-8 max-w-md text-[var(--ink-muted)]">
-        {products.length} pieces
-        {collection
-          ? ` in ${collections.find((c) => c.handle === collection)?.title ?? collection}`
-          : ""}
-        {q ? ` matching “${q}”` : ""}. Walk it like a showroom.
-      </p>
-      <div className="mb-10">
-        <Suspense fallback={<div className="h-12" />}>
+    <div className="plp">
+      <aside className="plp-nav">
+        <Suspense fallback={null}>
           <ShopFilters collections={collections} />
         </Suspense>
+      </aside>
+      <div>
+        <p className="plp-count">
+          {products.length} products
+          {collection
+            ? ` / ${collections.find((c) => c.handle === collection)?.title ?? collection}`
+            : ""}
+          {q ? ` / “${q}”` : ""}
+        </p>
+        <ProductGrid products={products} />
       </div>
-      <ProductGrid products={products} />
     </div>
   );
 }

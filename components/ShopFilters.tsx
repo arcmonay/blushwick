@@ -21,36 +21,34 @@ export function ShopFilters({ collections }: { collections: Collection[] }) {
   }
 
   return (
-    <div className="flex flex-col gap-5">
-      <div className="flex flex-wrap gap-x-4 gap-y-2">
+    <>
+      <button
+        type="button"
+        onClick={() => update({ collection: "all" })}
+        className={active === "all" ? "is-active" : ""}
+      >
+        All
+      </button>
+      {collections.map((c) => (
         <button
+          key={c.handle}
           type="button"
-          onClick={() => update({ collection: "all" })}
-          className={`rail-link ${active === "all" ? "is-active" : ""}`}
+          onClick={() => update({ collection: c.handle })}
+          className={active === c.handle ? "is-active" : ""}
         >
-          Everything
+          {c.title}
         </button>
-        {collections.map((c) => (
-          <button
-            key={c.handle}
-            type="button"
-            onClick={() => update({ collection: c.handle })}
-            className={`rail-link ${active === c.handle ? "is-active" : ""}`}
-          >
-            {c.title}
-          </button>
-        ))}
-      </div>
-      <label className="block w-full max-w-sm">
+      ))}
+      <label className="mt-6 block">
         <span className="sr-only">Search products</span>
         <input
           type="search"
           defaultValue={q}
-          placeholder="Look for a chaise…"
+          placeholder="Search"
           onChange={(e) => update({ q: e.target.value })}
-          className="w-full border-0 border-b border-[var(--line)] bg-transparent px-0 py-2 text-sm outline-none placeholder:text-[var(--ink-faint)] focus:border-[var(--copper)]"
+          className="w-full border-0 border-b border-[#111] bg-transparent px-0 py-2 text-[13px] outline-none"
         />
       </label>
-    </div>
+    </>
   );
 }

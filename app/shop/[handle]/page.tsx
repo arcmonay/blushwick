@@ -37,29 +37,27 @@ export default async function ProductPage({ params }: { params: Params }) {
 
   return (
     <>
-      <article className="poster" style={{ minHeight: "auto", paddingBottom: "3rem" }}>
-        <div className="polaroid polaroid--hero" style={{ maxWidth: "28rem" }}>
-          <ProductVisual product={product} priority className="!aspect-[4/5] !border-0" />
-        </div>
-        <div className="poster__copy" style={{ paddingTop: 0 }}>
-          {collection ? (
-            <p className="eyebrow">
+      <article className="pdp">
+        <ProductVisual product={product} priority />
+        <div>
+          <p className="cell-brand">
+            {collection ? (
               <Link href={`/collections/${collection.handle}`}>{collection.title}</Link>
-            </p>
-          ) : null}
-          <h1 className="font-display poster__title" style={{ fontSize: "clamp(2.4rem, 6vw, 4.2rem)" }}>
-            {shortTitle}
-          </h1>
-          <p className="mt-4 text-xl">
+            ) : (
+              "Blushwick"
+            )}
+          </p>
+          <h1>{shortTitle}</h1>
+          <p className="pdp-price">
             {formatMoney(product.price)}
             {product.compareAtPrice ? (
-              <span className="ml-3 text-base text-[var(--ink-faint)] line-through">
+              <span className="ml-3 text-[var(--ink-faint)] line-through">
                 {formatMoney(product.compareAtPrice)}
               </span>
             ) : null}
           </p>
-          <p className="poster__lede">{product.description}</p>
-          <ul className="mt-8 space-y-2 text-sm">
+          <p className="pdp-copy">{product.description}</p>
+          <ul className="pdp-specs">
             {[
               ["Material", product.material],
               ["Size", product.size],
@@ -68,20 +66,18 @@ export default async function ProductPage({ params }: { params: Params }) {
               ["Weight", `${product.weightLbs} lb`],
               ["SKU", product.sku],
             ].map(([label, value]) => (
-              <li key={label} className="flex justify-between gap-4 border-b border-dashed border-[var(--line)] py-2">
-                <span className="italic text-[var(--ink-faint)]">{label}</span>
+              <li key={label}>
+                <span>{label}</span>
                 <strong>{value}</strong>
               </li>
             ))}
           </ul>
-          <div className="mt-2">
-            <AddToCartButton handle={product.handle} />
-          </div>
+          <AddToCartButton handle={product.handle} />
         </div>
       </article>
       {related.length ? (
-        <section className="deck">
-          <h2 className="font-display deck__title">Also on this deck</h2>
+        <section className="catalog">
+          <p className="plp-count">Also in {collection?.title ?? "this collection"}</p>
           <ProductGrid products={related} />
         </section>
       ) : null}

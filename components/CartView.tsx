@@ -10,12 +10,10 @@ export function CartView() {
 
   if (!items.length) {
     return (
-      <div className="max-w-md">
-        <p className="text-lg text-[var(--ink-muted)]">
-          Nothing in here yet. Steal a chaise from the floor.
-        </p>
-        <Link href="/shop" className="ticket">
-          Walk the floor →
+      <div>
+        <p>Your shopping bag is empty.</p>
+        <Link href="/shop" className="bag-btn" style={{ maxWidth: "16rem", marginTop: "1.5rem" }}>
+          Continue shopping
         </Link>
       </div>
     );
@@ -29,21 +27,15 @@ export function CartView() {
             key={product.handle}
             className="grid grid-cols-[7rem_1fr] gap-4 sm:grid-cols-[9rem_1fr_auto]"
           >
-            <div className="polaroid !p-2">
-              <ProductVisual product={product} className="!aspect-square !border-0" />
-            </div>
+            <ProductVisual product={product} className="!aspect-square" />
             <div className="min-w-0">
-              <Link
-                href={`/shop/${product.handle}`}
-                className="font-display text-2xl leading-snug tracking-tight hover:text-[var(--copper)]"
-              >
+              <p className="cell-brand">Blushwick</p>
+              <Link href={`/shop/${product.handle}`} className="cell-name block">
                 {product.title.replace("Blushwick ", "")}
               </Link>
-              <p className="mt-1 text-sm text-[var(--ink-muted)]">
-                {formatMoney(product.price)}
-              </p>
+              <p className="cell-price">{formatMoney(product.price)}</p>
               <div className="mt-3 flex items-center gap-3">
-                <label className="text-xs uppercase tracking-[0.12em] text-[var(--ink-faint)]">
+                <label className="cell-brand">
                   Qty
                   <input
                     type="number"
@@ -52,19 +44,19 @@ export function CartView() {
                     onChange={(e) =>
                       setQuantity(product.handle, Number(e.target.value))
                     }
-                    className="ml-2 w-16 border-0 border-b border-[var(--line)] bg-transparent px-1 py-1 text-sm"
+                    className="ml-2 w-14 border-0 border-b border-[#111] bg-transparent px-1 py-1 text-[13px]"
                   />
                 </label>
                 <button
                   type="button"
                   onClick={() => removeItem(product.handle)}
-                  className="text-xs italic text-[var(--ink-faint)] hover:text-[var(--copper)]"
+                  className="cell-brand text-[var(--ink-muted)]"
                 >
-                  Take it out
+                  Remove
                 </button>
               </div>
             </div>
-            <p className="hidden text-right font-semibold sm:block">
+            <p className="hidden text-right text-[13px] sm:block">
               {formatMoney(product.price * quantity)}
             </p>
           </div>
@@ -72,24 +64,25 @@ export function CartView() {
       </div>
 
       <aside className="h-fit">
-        <h2 className="font-display text-3xl tracking-tight">The tally</h2>
-        <div className="mt-6 flex justify-between border-b border-dashed border-[var(--line)] pb-3 text-sm">
-          <span className="italic text-[var(--ink-muted)]">Subtotal</span>
-          <span className="font-semibold">{formatMoney(subtotal)}</span>
+        <p className="cell-brand">Order summary</p>
+        <div className="mt-4 flex justify-between border-b border-[var(--line)] pb-3 text-[13px]">
+          <span>Subtotal</span>
+          <span>{formatMoney(subtotal)}</span>
         </div>
-        <p className="mt-4 text-xs leading-relaxed text-[var(--ink-faint)]">
+        <p className="mt-4 text-[11px] uppercase tracking-[0.08em] text-[var(--ink-faint)]">
           Checkout connects to Shopify once your store credentials are set. Until
           then, the bag lives in this browser.
         </p>
-        <button type="button" className="ticket mt-6 w-full text-center" disabled>
-          Checkout via Shopify
+        <button type="button" className="bag-btn" disabled>
+          Checkout
         </button>
-        <button type="button" onClick={clear} className="mt-4 block text-sm italic text-[var(--ink-faint)]">
-          Empty the bag
+        <button
+          type="button"
+          onClick={clear}
+          className="mt-4 block text-[11px] uppercase tracking-[0.08em] text-[var(--ink-muted)]"
+        >
+          Empty bag
         </button>
-        <Link href="/shop" className="mt-4 block text-sm text-[var(--copper)]">
-          Keep walking the floor →
-        </Link>
       </aside>
     </div>
   );

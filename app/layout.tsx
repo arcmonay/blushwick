@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import { Fraunces, Inter } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { CartProvider } from "@/lib/cart-context";
@@ -11,8 +11,8 @@ const display = Fraunces({
   axes: ["SOFT", "opsz"],
 });
 
-const body = Manrope({
-  variable: "--font-manrope",
+const body = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -30,12 +30,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${display.variable} ${body.variable} h-full`}>
       <body className="min-h-full antialiased">
         <CartProvider>
-          <div className="site-shell">
+          <div className="site">
             <Header />
-            <div className="site-main">
-              <main className="flex-1">{children}</main>
-              <Footer />
-            </div>
+            <main className="site-main">{children}</main>
+            <Footer />
           </div>
         </CartProvider>
       </body>

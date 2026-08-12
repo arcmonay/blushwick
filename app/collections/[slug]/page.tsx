@@ -29,19 +29,25 @@ export default async function CollectionPage({ params }: Props) {
   const products = getProductsByCollection(slug);
 
   return (
-    <div className="deck" style={{ paddingTop: "2.5rem" }}>
-      <p className="mb-4 text-sm italic text-[var(--ink-faint)]">
-        <Link href="/shop" className="hover:text-[var(--ink)]">
-          The floor
-        </Link>
-        <span className="mx-2">·</span>
-        <span>{collection.title}</span>
-      </p>
-      <h1 className="font-display deck__title">{collection.title}</h1>
-      <p className="mb-10 max-w-md text-[var(--ink-muted)]">
-        {collection.description} {products.length} pieces on the deck.
-      </p>
-      <ProductGrid products={products} />
+    <div className="plp">
+      <aside className="plp-nav">
+        <Link href="/shop">All</Link>
+        {getCollections().map((c) => (
+          <Link
+            key={c.handle}
+            href={`/collections/${c.handle}`}
+            className={c.handle === slug ? "is-active" : ""}
+          >
+            {c.title}
+          </Link>
+        ))}
+      </aside>
+      <div>
+        <p className="plp-count">
+          {collection.title} / {products.length} products
+        </p>
+        <ProductGrid products={products} />
+      </div>
     </div>
   );
 }

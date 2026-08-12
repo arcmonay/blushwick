@@ -16,14 +16,14 @@ export function AddToCartButton({
   return (
     <button
       type="button"
-      className={`ticket ${className}`.trim()}
+      className={`bag-btn ${className}`.trim()}
       onClick={() => {
         addItem(handle);
         setAdded(true);
         window.setTimeout(() => setAdded(false), 1400);
       }}
     >
-      {added ? "In the bag" : "Drop in the bag →"}
+      {added ? "Added" : "Add to bag"}
     </button>
   );
 }
