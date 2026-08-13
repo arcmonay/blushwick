@@ -1,28 +1,34 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ProductVisual } from "@/components/ProductVisual";
 import { getCollections, getFeaturedProducts, getProducts } from "@/lib/products";
 
 export default function HomePage() {
   const featured = getFeaturedProducts(8);
-  const hero = featured[0];
-  const rest = featured.slice(1);
   const collections = getCollections();
   const total = getProducts().length;
 
   return (
     <>
-      {hero ? (
-        <section className="feature">
-          <Link href={`/shop/${hero.handle}`} className="feature__media">
-            <ProductVisual product={hero} priority className="!aspect-[16/9] md:!aspect-[21/9]" />
-          </Link>
-          <div className="feature__caption">
-            <p>Featured</p>
-            <h1 className="font-display">{hero.title.replace("Blushwick ", "")}</h1>
-            <Link href="/shop">Shop now</Link>
+      <section className="feature">
+        <Link href="/shop" className="feature__media">
+          <div className="relative aspect-[16/9] overflow-hidden bg-[#f4f4f4] md:aspect-[21/9]">
+            <Image
+              src="/hero.webp"
+              alt="Striped chaise lounges on a sun deck at golden hour"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-[50%_70%]"
+            />
           </div>
-        </section>
-      ) : null}
+        </Link>
+        <div className="feature__caption">
+          <p>The chaise edit</p>
+          <h1 className="font-display">Out here, all day</h1>
+          <Link href="/shop">Shop now</Link>
+        </div>
+      </section>
 
       <section className="strip">
         {collections.map((c) => (
@@ -35,7 +41,7 @@ export default function HomePage() {
 
       <section className="catalog">
         <div className="product-grid">
-          {rest.map((product) => (
+          {featured.map((product) => (
             <Link key={product.id} href={`/shop/${product.handle}`} className="cell">
               <ProductVisual product={product} />
               <p className="cell-brand">Blushwick</p>
