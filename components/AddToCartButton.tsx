@@ -16,14 +16,15 @@ export function AddToCartButton({
   return (
     <button
       type="button"
-      className={`bag-btn ${className}`.trim()}
+      className={`btn btn--block ${className}`.trim()}
+      style={{ marginTop: "1.5rem" }}
       onClick={() => {
         addItem(handle);
         setAdded(true);
         window.setTimeout(() => setAdded(false), 1400);
       }}
     >
-      {added ? "Added" : "Add to bag"}
+      {added ? "Added to cart" : "Add to cart"}
     </button>
   );
 }

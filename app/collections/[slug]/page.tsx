@@ -31,7 +31,7 @@ export default async function CollectionPage({ params }: Props) {
   return (
     <div className="plp">
       <aside className="plp-nav">
-        <Link href="/shop">All</Link>
+        <Link href="/shop">All outdoor</Link>
         {getCollections().map((c) => (
           <Link
             key={c.handle}
@@ -43,9 +43,9 @@ export default async function CollectionPage({ params }: Props) {
         ))}
       </aside>
       <div>
-        <p className="plp-count">
-          {collection.title} / {products.length} products
-        </p>
+        <h1 className="plp-title">{collection.title}</h1>
+        <p className="plp-desc">{collection.description}</p>
+        <p className="plp-count">{products.length} items</p>
         <ProductGrid products={products} />
       </div>
     </div>

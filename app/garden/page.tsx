@@ -1,24 +1,30 @@
+import Link from "next/link";
+
 export const metadata = {
-  title: "The yard",
-  description: "How Blushwick furnishes a patio as a set, not a pile of chairs.",
+  title: "Outdoor living",
+  description:
+    "How Blushwick furnishes a patio as an outdoor living room — seating, shade, and dining that share a finish.",
 };
 
 export default function GardenPage() {
   return (
     <article className="page">
-      <p className="cell-brand">The yard</p>
-      <h1 className="font-display">Shade, a chaise, a drink table.</h1>
+      <p className="section__eyebrow">Outdoor living</p>
+      <h1>The comfort of a living room, outside</h1>
       <div className="space-y-5">
         <p>
-          A patio works when the pieces share a finish. The Petal chaise next to
-          the Petal drink table under a Petal umbrella looks like a room, not a
-          clearance aisle.
+          A patio works when seating, shade, and tables share a finish. Blushwick
+          lists material, size, and sun-rated textiles so you can match a
+          sectional to the same-cover pillows — or start with a patio bundle and
+          be done.
         </p>
         <p>
-          Blushwick listings are specified the way a showroom would: material,
-          size, and sun-rated textiles—so you can match a sectional to the
-          same-cover pillows.
+          Browse by type, or open the full outdoor catalog and filter your way
+          to a finished deck.
         </p>
+        <Link href="/shop" className="btn">
+          Shop outdoor
+        </Link>
       </div>
     </article>
   );

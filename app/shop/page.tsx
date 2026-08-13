@@ -9,8 +9,9 @@ import {
 } from "@/lib/products";
 
 export const metadata = {
-  title: "Shop",
-  description: "Browse 100+ Blushwick patio chaises, sofas, umbrellas, and bundles.",
+  title: "Outdoor",
+  description:
+    "Browse Blushwick outdoor furniture — chaises, sofas, dining, umbrellas, hammocks, and bundles.",
 };
 
 type Props = {
@@ -37,12 +38,17 @@ export default async function ShopPage({ searchParams }: Props) {
         </Suspense>
       </aside>
       <div>
+        <h1 className="plp-title">All outdoor living</h1>
+        <p className="plp-desc">
+          The comfort of a living room, built for the patio. Filter by type or
+          search the full deck.
+        </p>
         <p className="plp-count">
-          {products.length} products
+          {products.length} items
           {collection
-            ? ` / ${collections.find((c) => c.handle === collection)?.title ?? collection}`
+            ? ` · ${collections.find((c) => c.handle === collection)?.title ?? collection}`
             : ""}
-          {q ? ` / “${q}”` : ""}
+          {q ? ` · “${q}”` : ""}
         </p>
         <ProductGrid products={products} />
       </div>

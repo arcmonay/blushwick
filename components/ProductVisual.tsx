@@ -11,7 +11,7 @@ export function ProductVisual({ product, className = "", priority = false }: Pro
   const src = product.image || `/products/${product.handle}.webp`;
 
   return (
-    <div className={`relative aspect-[4/5] overflow-hidden bg-[#f4f4f4] ${className}`}>
+    <div className={`relative overflow-hidden bg-[var(--surface)] aspect-square ${className}`.trim()}>
       <Image
         src={src}
         alt={product.title}

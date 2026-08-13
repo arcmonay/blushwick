@@ -3,19 +3,16 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
-import { BrandLogo } from "@/components/BrandLogo";
 import { useCart } from "@/lib/cart-context";
 
-const left = [
+const nav = [
   { href: "/collections/chaises", label: "Chaises" },
   { href: "/collections/sofas", label: "Sofas" },
   { href: "/collections/dining", label: "Dining" },
-  { href: "/shop", label: "Everything else" },
-];
-
-const right = [
-  { href: "/garden", label: "The yard" },
-  { href: "/about", label: "About" },
+  { href: "/collections/umbrellas", label: "Shade" },
+  { href: "/collections/hammocks", label: "Hammocks" },
+  { href: "/collections/bundles", label: "Bundles" },
+  { href: "/garden", label: "Outdoor living" },
 ];
 
 export function Header() {
@@ -35,76 +32,75 @@ export function Header() {
     const q = query.trim();
     router.push(q ? `/shop?q=${encodeURIComponent(q)}` : "/shop");
     setSearchOpen(false);
+    setMenuOpen(false);
   }
 
   return (
-    <header className="topbar">
-      <div className="topbar__row">
+    <header className="site-header">
+      <div className="header-promo">
+        Free design advice for your patio · Shop outdoor furniture made for real sun
+      </div>
+      <div className="header-bar">
         <button
           type="button"
-          className="topbar__menu"
+          className="header-menu"
           onClick={() => setMenuOpen((v) => !v)}
           aria-expanded={menuOpen}
         >
           Menu
         </button>
 
-        <nav className="topbar__left">
-          {left.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className={isActive(link.href) ? "is-active" : ""}
-            >
-              {link.label}
-            </Link>
-          ))}
-        </nav>
-
-        <Link href="/" className="wordmark">
-          <BrandLogo width={22} height={22} priority />
+        <Link href="/" className="header-logo">
           Blushwick
         </Link>
 
-        <nav className="topbar__right">
-          {right.map((link) => (
+        <nav className="header-nav" aria-label="Primary">
+          {nav.map((item) => (
             <Link
-              key={link.href}
-              href={link.href}
-              className={isActive(link.href) ? "is-active" : ""}
+              key={item.href}
+              href={item.href}
+              className={isActive(item.href) ? "is-active" : ""}
             >
-              {link.label}
+              {item.label}
             </Link>
           ))}
+        </nav>
+
+        <div className="header-actions">
           <button type="button" onClick={() => setSearchOpen((v) => !v)}>
             Search
           </button>
-          <Link
-            href="/cart"
-            className={`bag-link ${pathname === "/cart" ? "is-active" : ""}`}
-          >
-            Shopping bag{count > 0 ? ` (${count})` : ""}
-          </Link>
-        </nav>
+          <Link href="/about">About</Link>
+          <Link href="/cart">Cart{count > 0 ? ` (${count})` : ""}</Link>
+        </div>
       </div>
 
       {menuOpen ? (
-        <nav className="topbar__drawer">
-          {[...left, ...right, { href: "/cart", label: "Shopping bag" }].map((link) => (
+        <nav className="header-drawer">
+          {nav.map((item) => (
             <Link
-              key={link.href}
-              href={link.href}
+              key={item.href}
+              href={item.href}
               onClick={() => setMenuOpen(false)}
-              className={isActive(link.href) ? "is-active" : ""}
+              className={isActive(item.href) ? "is-active" : ""}
             >
-              {link.label}
+              {item.label}
             </Link>
           ))}
+          <Link href="/shop" onClick={() => setMenuOpen(false)}>
+            Shop all
+          </Link>
+          <Link href="/about" onClick={() => setMenuOpen(false)}>
+            About
+          </Link>
+          <Link href="/cart" onClick={() => setMenuOpen(false)}>
+            Cart{count > 0 ? ` (${count})` : ""}
+          </Link>
         </nav>
       ) : null}
 
       {searchOpen ? (
-        <form className="topbar__search" onSubmit={onSearch}>
+        <form className="header-search" onSubmit={onSearch}>
           <label className="sr-only" htmlFor="site-search">
             Search
           </label>
@@ -113,7 +109,7 @@ export function Header() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search"
+            placeholder="Search outdoor furniture"
             autoFocus
           />
         </form>

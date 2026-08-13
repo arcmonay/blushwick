@@ -38,20 +38,24 @@ export default async function ProductPage({ params }: { params: Params }) {
   return (
     <>
       <article className="pdp">
-        <ProductVisual product={product} priority />
-        <div>
-          <p className="cell-brand">
+        <div className="pdp-media">
+          <ProductVisual product={product} priority className="!aspect-[4/5] md:!min-h-[34rem]" />
+        </div>
+        <div className="pdp-info">
+          <p className="pdp-collection">
             {collection ? (
-              <Link href={`/collections/${collection.handle}`}>{collection.title}</Link>
+              <Link href={`/collections/${collection.handle}`}>
+                {collection.title}
+              </Link>
             ) : (
-              "Blushwick"
+              "Outdoor"
             )}
           </p>
           <h1>{shortTitle}</h1>
           <p className="pdp-price">
             {formatMoney(product.price)}
             {product.compareAtPrice ? (
-              <span className="ml-3 text-[var(--ink-faint)] line-through">
+              <span className="product-card__compare">
                 {formatMoney(product.compareAtPrice)}
               </span>
             ) : null}
@@ -76,8 +80,12 @@ export default async function ProductPage({ params }: { params: Params }) {
         </div>
       </article>
       {related.length ? (
-        <section className="catalog">
-          <p className="plp-count">Also in {collection?.title ?? "this collection"}</p>
+        <section className="section">
+          <div className="section__head">
+            <h2 className="section__title">
+              More from {collection?.title ?? "this collection"}
+            </h2>
+          </div>
           <ProductGrid products={related} />
         </section>
       ) : null}

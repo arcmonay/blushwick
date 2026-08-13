@@ -1,22 +1,23 @@
 export const metadata = {
   title: "About",
-  description: "About Blushwick patio furniture.",
+  description: "About Blushwick outdoor patio furniture.",
 };
 
 export default function AboutPage() {
   return (
     <article className="page">
-      <p className="cell-brand">About</p>
-      <h1 className="font-display">Furniture with a sense of humor.</h1>
+      <p className="section__eyebrow">About</p>
+      <h1>Patio furniture for real outdoor rooms</h1>
       <div className="space-y-5">
         <p>
-          Blushwick is a patio line for people who take the furniture seriously
-          and the afternoon less so. Chaises, sofas, umbrellas, hammocks, and
-          the little tables that hold the glass.
+          Blushwick is an outdoor furniture catalog for patios and decks —
+          chaises, sofas, dining sets, umbrellas, hammocks, cushions, and
+          matched bundles.
         </p>
         <p>
-          Import <code>data/shopify-products.csv</code> when you are ready to
-          sell. Until then, the shop and bag run on the local catalog.
+          The storefront is Shopify-ready. Import{" "}
+          <code>data/shopify-products.csv</code> when you are ready to sell.
+          Until credentials are set, the shop and cart run on the local catalog.
         </p>
       </div>
     </article>

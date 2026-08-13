@@ -27,7 +27,7 @@ export function ShopFilters({ collections }: { collections: Collection[] }) {
         onClick={() => update({ collection: "all" })}
         className={active === "all" ? "is-active" : ""}
       >
-        All
+        All outdoor
       </button>
       {collections.map((c) => (
         <button
@@ -39,14 +39,14 @@ export function ShopFilters({ collections }: { collections: Collection[] }) {
           {c.title}
         </button>
       ))}
-      <label className="mt-6 block">
+      <label className="mt-2 block w-full">
         <span className="sr-only">Search products</span>
         <input
           type="search"
           defaultValue={q}
           placeholder="Search"
           onChange={(e) => update({ q: e.target.value })}
-          className="w-full border-0 border-b border-[#111] bg-transparent px-0 py-2 text-[13px] outline-none"
+          className="plp-search"
         />
       </label>
     </>
